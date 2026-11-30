@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/38396ca8-7ee7-4e8e-a025-94d1653ef343
 
 RK3588 开发板所需内核为 Rockchip BSP 6.1，所需系统为 Debian/Ubuntu
 
-> 建议使用 Orange Pi 5 Plus 开发板作为入门，[镜像下载](https://pan.baidu.com/s/1wQJADWox-dDGDBWesU4PBA?pwd=gvbg)
+> 建议使用 Orange Pi 5 Plus 开发板作为入门，[推荐镜像下载](https://pan.baidu.com/s/1wQJADWox-dDGDBWesU4PBA?pwd=gvbg)，也可以去 Orange Pi 官网下载
 
 搭建环境
 
